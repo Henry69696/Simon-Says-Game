@@ -1,0 +1,52 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: Minecraft, sans-serif;
+}
+
+.styleChange{
+    color: blue;
+    font-weight: bold;
+    font-style: italic;
+}
+.square{
+    margin: 10px;
+    border-radius: 20%;
+    border: 10px solid black;
+}
+.red{
+    background-color: red;
+}
+.blue{
+    background-color: blue;
+}
+.yellow{
+    background-color: yellow;
+}
+.purple{
+    background-color: purple;
+}
+.title{
+    text-align: center;
+    color: black;
+    font-stretch: extra-expanded;
+}
+.container-flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container-grid{
+    display: grid;
+    grid-template: 300px 300px / 300px 300px;
+}
+.styleChange{
+    opacity: 80%;
+}
+.gameOver{
+    background-color: darkred;
+}
+
